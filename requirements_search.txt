@@ -8,3 +8,4 @@ langgraph
 ddgs
 arxiv
 wikipedia
+python-dotenv
